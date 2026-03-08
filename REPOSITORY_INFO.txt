@@ -1,0 +1,2 @@
+Repository Name: ai-contract-risk-analyzer
+Description: Streamlit app that parses contract text, detects common clause categories, and assigns explainable risk scores.
